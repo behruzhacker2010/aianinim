@@ -1,0 +1,6 @@
+{
+  "name": "AnonimAI Bot",
+  "description": "Anonim 1-ga-1 suhbat va egasi yozgan qoidalar asosida shaxsiy hamda anonim xabarlarga avtomatik AI javob beruvchi Telegram bot boshqaruv tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
